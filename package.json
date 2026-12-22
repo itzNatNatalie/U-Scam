@@ -1,0 +1,13 @@
+{
+  "name": "u-scam-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "npx netlify-cli@latest dev",
+    "deploy": "npx netlify-cli@latest deploy --prod --dir=public --functions=netlify/functions --no-build"
+  }
+}

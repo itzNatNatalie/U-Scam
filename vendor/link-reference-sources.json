@@ -1,0 +1,12 @@
+{
+  "reviewed_on": "2026-10-24",
+  "note": "Reference domains support URL-text warnings, not an exhaustive list of legitimate services or an endorsement of any visited page. No runtime target fetching is performed.",
+  "public_suffix_list": "https://publicsuffix.org/list/public_suffix_list.dat",
+  "brand_sources": [
+    {"brand": "Maybank", "urls": ["https://www.maybank2u.com.my/", "https://www.maybank.com/"], "note": "Maybank2u responded during review; the corporate site timed out."},
+    {"brand": "CIMB", "urls": ["https://www.cimb.com.my/en/personal/home.html", "https://www.cimbclicks.com.my/"], "note": "Additional service domains come from links on the official CIMB homepage."},
+    {"brand": "UTP", "urls": ["https://www.utp.edu.my/Pages/Home.aspx"], "note": "Includes the two exact Microsoft CRM portal hostnames linked by the university homepage."},
+    {"brand": "Pos Malaysia", "urls": ["https://www.pos.com.my/"], "note": "The official host rejected the automated page fetch with 403."},
+    {"brand": "TNG Digital / Touch n Go", "urls": ["https://www.tngdigital.com.my/", "https://www.touchngo.com.my/"]}
+  ]
+}

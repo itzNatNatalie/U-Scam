@@ -1,0 +1,7 @@
+{
+  "published_version": 8,
+  "source_commit": "7bb8987b8d75c70f54652fa3a8dd7d5204deee46",
+  "exported_at": "2026-10-23T18:46:19.708Z",
+  "target": "Netlify",
+  "notes": "Matches the published site. The cancelled sharing/navigation changes are not included."
+}

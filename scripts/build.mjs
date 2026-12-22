@@ -1,0 +1,10 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+const file=new URL('../app/prototype.ts',import.meta.url);
+const source=(await readFile(file,'utf8')).trim();
+const match=source.match(/^export const prototypeHtml = ([\s\S]+);$/);
+if(!match)throw Error('Unexpected HTML source format');
+const html=JSON.parse(match[1]);
+if(typeof html!=='string'||!html.startsWith('<!doctype html>'))throw Error('Invalid page source');
+await mkdir(new URL('../public/',import.meta.url),{recursive:true});
+await writeFile(new URL('../public/index.html',import.meta.url),html);
+console.log('Built public/index.html. Browser assets are already included.');
